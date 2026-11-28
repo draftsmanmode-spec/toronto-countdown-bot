@@ -588,6 +588,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-9e53175752": {
+      "offered": [
+        "2026-11-28"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1279,6 +1286,17 @@
         }
       ],
       "reminded": true
+    },
+    "2026-11-28": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-9e53175752",
+          "message_id": 404,
+          "at": "2026-11-28T13:57-05:00"
+        }
+      ],
+      "reminded": false
     }
   },
   "enriched": {}
