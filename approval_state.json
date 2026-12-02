@@ -612,24 +612,6 @@
     }
   },
   "days": {
-    "2026-10-02": {
-      "status": "sent",
-      "offers": [
-        {
-          "id": "q-cd3be5c9ca",
-          "message_id": 266,
-          "at": "2026-10-02T06:00-04:00"
-        },
-        {
-          "id": "q-365fe72283",
-          "message_id": 269,
-          "at": "2026-10-02T14:08-04:00"
-        }
-      ],
-      "reminded": false,
-      "sent_id": "q-365fe72283",
-      "sent_kind": "timeless"
-    },
     "2026-10-03": {
       "status": "sent",
       "offers": [
