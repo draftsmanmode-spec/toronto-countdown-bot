@@ -616,6 +616,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-1cb50cbc90": {
+      "offered": [
+        "2026-12-04"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1304,6 +1311,17 @@
           "id": "q-e12bdffc12",
           "message_id": 412,
           "at": "2026-12-03T08:25-05:00"
+        }
+      ],
+      "reminded": false
+    },
+    "2026-12-04": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-1cb50cbc90",
+          "message_id": 413,
+          "at": "2026-12-04T12:57-05:00"
         }
       ],
       "reminded": false
