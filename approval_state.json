@@ -637,6 +637,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-ef24ec56a5": {
+      "offered": [
+        "2026-12-07"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1307,6 +1314,17 @@
         }
       ],
       "reminded": true
+    },
+    "2026-12-07": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-ef24ec56a5",
+          "message_id": 420,
+          "at": "2026-12-07T16:53-05:00"
+        }
+      ],
+      "reminded": false
     }
   },
   "enriched": {}
