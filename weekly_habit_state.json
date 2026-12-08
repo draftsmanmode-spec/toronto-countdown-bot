@@ -10,7 +10,8 @@
     22,
     25,
     26,
-    29
+    29,
+    33
   ],
   "history": [
     {
@@ -76,6 +77,12 @@
       "index": 25,
       "title": "Do a 'worry window'",
       "title_uk": "Виділи «вікно для тривоги»"
+    },
+    {
+      "date": "2026-12-08",
+      "index": 33,
+      "title": "Do a 20-minute weekly finance check-in",
+      "title_uk": "20 хвилин на фінанси раз на тиждень"
     }
   ]
 }
