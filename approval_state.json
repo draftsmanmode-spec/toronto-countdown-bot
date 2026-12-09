@@ -654,19 +654,6 @@
     }
   },
   "days": {
-    "2026-10-09": {
-      "status": "sent",
-      "offers": [
-        {
-          "id": "q-f39bfa9a67",
-          "message_id": 287,
-          "at": "2026-10-09T08:23-04:00"
-        }
-      ],
-      "reminded": false,
-      "sent_id": "q-f39bfa9a67",
-      "sent_kind": "timeless"
-    },
     "2026-10-10": {
       "status": "sent",
       "offers": [
@@ -1321,7 +1308,7 @@
       "reminded": false
     },
     "2026-12-08": {
-      "status": "pending",
+      "status": "expired",
       "offers": [
         {
           "id": "q-9fb61779f6",
