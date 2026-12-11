@@ -665,20 +665,16 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-cc3ce4ddaf": {
+      "offered": [
+        "2026-12-11"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
-    "2026-10-11": {
-      "status": "skipped",
-      "offers": [
-        {
-          "id": "q-a293c2eb6d",
-          "message_id": 292,
-          "at": "2026-10-11T08:23-04:00"
-        }
-      ],
-      "reminded": false
-    },
     "2026-10-12": {
       "status": "sent",
       "offers": [
@@ -1331,12 +1327,23 @@
       "reminded": false
     },
     "2026-12-10": {
-      "status": "pending",
+      "status": "expired",
       "offers": [
         {
           "id": "q-42de0b0f3e",
           "message_id": 425,
           "at": "2026-12-10T22:26-05:00"
+        }
+      ],
+      "reminded": false
+    },
+    "2026-12-11": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-cc3ce4ddaf",
+          "message_id": 426,
+          "at": "2026-12-11T15:52-05:00"
         }
       ],
       "reminded": false
