@@ -672,6 +672,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-75e895e654": {
+      "offered": [
+        "2026-12-12"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1331,6 +1338,17 @@
           "id": "q-cc3ce4ddaf",
           "message_id": 426,
           "at": "2026-12-11T15:52-05:00"
+        }
+      ],
+      "reminded": false
+    },
+    "2026-12-12": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-75e895e654",
+          "message_id": 427,
+          "at": "2026-12-12T21:54-05:00"
         }
       ],
       "reminded": false
