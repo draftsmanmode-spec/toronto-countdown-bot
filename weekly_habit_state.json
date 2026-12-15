@@ -10,6 +10,7 @@
     22,
     25,
     26,
+    28,
     29,
     33
   ],
@@ -83,6 +84,12 @@
       "index": 33,
       "title": "Do a 20-minute weekly finance check-in",
       "title_uk": "20 хвилин на фінанси раз на тиждень"
+    },
+    {
+      "date": "2026-12-15",
+      "index": 28,
+      "title": "Do a favor with no expectation of return",
+      "title_uk": "Зроби послугу, нічого не очікуючи взамін"
     }
   ]
 }
