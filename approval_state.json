@@ -686,6 +686,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-154e143ea8": {
+      "offered": [
+        "2026-12-15"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1328,6 +1335,17 @@
           "id": "q-cd5de16454",
           "message_id": 429,
           "at": "2026-12-13T12:41-05:00"
+        }
+      ],
+      "reminded": false
+    },
+    "2026-12-15": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-154e143ea8",
+          "message_id": 432,
+          "at": "2026-12-15T20:11-05:00"
         }
       ],
       "reminded": false
