@@ -700,6 +700,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-befdcd55a7": {
+      "offered": [
+        "2026-12-17"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1343,6 +1350,17 @@
         }
       ],
       "reminded": true
+    },
+    "2026-12-17": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-befdcd55a7",
+          "message_id": 435,
+          "at": "2026-12-17T11:34-05:00"
+        }
+      ],
+      "reminded": false
     }
   },
   "enriched": {}
