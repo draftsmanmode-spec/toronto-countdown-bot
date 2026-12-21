@@ -12,6 +12,7 @@
     26,
     28,
     29,
+    30,
     33
   ],
   "history": [
@@ -90,6 +91,12 @@
       "index": 28,
       "title": "Do a favor with no expectation of return",
       "title_uk": "Зроби послугу, нічого не очікуючи взамін"
+    },
+    {
+      "date": "2026-12-21",
+      "index": 30,
+      "title": "Take the stairs this week",
+      "title_uk": "Цього тижня ходи сходами"
     }
   ]
 }
