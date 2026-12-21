@@ -1365,6 +1365,11 @@
         }
       ],
       "reminded": true
+    },
+    "2026-12-21": {
+      "status": "pending",
+      "offers": [],
+      "reminded": false
     }
   },
   "enriched": {}
