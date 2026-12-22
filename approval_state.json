@@ -728,6 +728,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-b11cdc8356": {
+      "offered": [
+        "2026-12-21"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1368,7 +1375,13 @@
     },
     "2026-12-21": {
       "status": "pending",
-      "offers": [],
+      "offers": [
+        {
+          "id": "q-b11cdc8356",
+          "message_id": 447,
+          "at": "2026-12-21T20:24-05:00"
+        }
+      ],
       "reminded": false
     }
   },
