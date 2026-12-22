@@ -735,6 +735,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-22b4839514": {
+      "offered": [
+        "2026-12-22"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1369,6 +1376,17 @@
           "id": "q-b11cdc8356",
           "message_id": 447,
           "at": "2026-12-21T20:24-05:00"
+        }
+      ],
+      "reminded": false
+    },
+    "2026-12-22": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-22b4839514",
+          "message_id": 449,
+          "at": "2026-12-22T11:45-05:00"
         }
       ],
       "reminded": false
