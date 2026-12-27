@@ -770,6 +770,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-a5a7583716": {
+      "offered": [
+        "2026-12-27"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1401,6 +1408,17 @@
         }
       ],
       "reminded": true
+    },
+    "2026-12-27": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-a5a7583716",
+          "message_id": 460,
+          "at": "2026-12-27T09:36-05:00"
+        }
+      ],
+      "reminded": false
     }
   },
   "enriched": {}
