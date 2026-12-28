@@ -4,6 +4,7 @@
     4,
     5,
     7,
+    13,
     15,
     19,
     20,
@@ -97,6 +98,12 @@
       "index": 30,
       "title": "Take the stairs this week",
       "title_uk": "Цього тижня ходи сходами"
+    },
+    {
+      "date": "2026-12-28",
+      "index": 13,
+      "title": "Practice box breathing when stressed",
+      "title_uk": "Практикуй «квадратне дихання» у стресі"
     }
   ]
 }
