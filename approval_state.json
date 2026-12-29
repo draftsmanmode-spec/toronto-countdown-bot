@@ -784,6 +784,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-2564152732": {
+      "offered": [
+        "2026-12-29"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1413,6 +1420,17 @@
         }
       ],
       "reminded": true
+    },
+    "2026-12-29": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-2564152732",
+          "message_id": 466,
+          "at": "2026-12-29T13:00-05:00"
+        }
+      ],
+      "reminded": false
     }
   },
   "enriched": {}
