@@ -794,17 +794,6 @@
     }
   },
   "days": {
-    "2026-10-30": {
-      "status": "expired",
-      "offers": [
-        {
-          "id": "q-a2a2f4cc01",
-          "message_id": 337,
-          "at": "2026-10-30T08:23-04:00"
-        }
-      ],
-      "reminded": true
-    },
     "2026-10-31": {
       "status": "expired",
       "offers": [
@@ -1422,7 +1411,7 @@
       "reminded": true
     },
     "2026-12-29": {
-      "status": "pending",
+      "status": "expired",
       "offers": [
         {
           "id": "q-2564152732",
