@@ -798,6 +798,13 @@
       ],
       "sent": [],
       "never": false
+    },
+    "q-8da5b6eee2": {
+      "offered": [
+        "2026-12-31"
+      ],
+      "sent": [],
+      "never": false
     }
   },
   "days": {
@@ -1427,6 +1434,17 @@
         }
       ],
       "reminded": true
+    },
+    "2026-12-31": {
+      "status": "pending",
+      "offers": [
+        {
+          "id": "q-8da5b6eee2",
+          "message_id": 470,
+          "at": "2026-12-31T13:44-05:00"
+        }
+      ],
+      "reminded": false
     }
   },
   "enriched": {}
